@@ -87,7 +87,7 @@ I take a product from idea to a working, deployed system — frontend, API, auth
 
 ## Selected Work
 
-### 1. Cook — AI-Powered Full-Stack Cloud IDE & App Builder
+### 1. [Cook](https://github.com/kailash1354/Cook) — AI-Powered Full-Stack Cloud IDE & App Builder
 
 A browser-based AI Cloud IDE. Prompt a streaming Anthropic Claude coding agent over Server-Sent Events, with Plan Mode and a multi-tool Build Mode that reads, edits, and writes files and validates the build — then preview it live and publish it to a shareable URL.
 
@@ -98,11 +98,11 @@ A browser-based AI Cloud IDE. Prompt a streaming Anthropic Claude coding agent o
 
 `Next.js · React · TypeScript · PostgreSQL · Prisma · Better Auth · Claude SDK · esbuild · Stripe · Tailwind CSS`
 
-[![Cook](https://github-readme-stats.vercel.app/api/pin/?username=kailash1354&repo=Cook&theme=tokyonight&hide_border=true)](https://github.com/kailash1354/Cook)
+[View Cook on GitHub →](https://github.com/kailash1354/Cook)
 
 ---
 
-### 2. RideX — Real-Time Multi-Partner Vehicle Booking Platform
+### 2. [RideX](https://github.com/kailash1354/RideX) — Real-Time Multi-Partner Vehicle Booking Platform
 
 A three-role mobility platform: User, Driver/Partner, Admin. Not a CRUD demo — it has the hard parts of a real booking product.
 
@@ -115,27 +115,27 @@ A three-role mobility platform: User, Driver/Partner, Admin. Not a CRUD demo —
 
 `Next.js · TypeScript · MongoDB · Node.js · Express · Socket.io · Auth.js · Redux Toolkit · Zod · Razorpay · Cloudinary`
 
-[![RideX](https://github-readme-stats.vercel.app/api/pin/?username=kailash1354&repo=RideX&theme=tokyonight&hide_border=true)](https://github.com/kailash1354/RideX)
+[View RideX on GitHub →](https://github.com/kailash1354/RideX)
 
 ---
 
-### 3. Authentication-Management-System — Production-Ready Auth Service
+### 3. [Authentication-Management-System](https://github.com/kailash1354/Authentication-Management-System) — Production-Ready Auth Service
 
 Registration, login, email verification and password management. Reusable, secure backend auth for any app — built with Node.js, Express, and MongoDB.
 
 `Node.js · Express · MongoDB`
 
-[![Authentication-Management-System](https://github-readme-stats.vercel.app/api/pin/?username=kailash1354&repo=Authentication-Management-System&theme=tokyonight&hide_border=true)](https://github.com/kailash1354/Authentication-Management-System)
+[View Authentication-Management-System on GitHub →](https://github.com/kailash1354/Authentication-Management-System)
 
 ---
 
-### 4. LinkedIn-Bot — Autonomous LinkedIn Job Applier
+### 4. [LinkedIn-Bot](https://github.com/kailash1354/LinkedIn-Bot) — Autonomous LinkedIn Job Applier
 
 Automates LinkedIn job applications in Python — built to save hours of repetitive applying.
 
 `Python`
 
-[![LinkedIn-Bot](https://github-readme-stats.vercel.app/api/pin/?username=kailash1354&repo=LinkedIn-Bot&theme=tokyonight&hide_border=true)](https://github.com/kailash1354/LinkedIn-Bot)
+[View LinkedIn-Bot on GitHub →](https://github.com/kailash1354/LinkedIn-Bot)
 
 ---
 
@@ -156,9 +156,11 @@ Automates LinkedIn job applications in Python — built to save hours of repetit
 
 <div align="center">
 
-![Kailash's GitHub Stats](https://github-readme-stats.vercel.app/api?username=kailash1354&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kailash1354&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kailash1354&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kailash1354&theme=tokyonight)
+![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kailash1354&theme=tokyonight)
+![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kailash1354&theme=tokyonight)
 
 </div>
 

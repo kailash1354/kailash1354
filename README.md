@@ -21,7 +21,7 @@ Pune, India · Open to Remote & Relocation · Immediate Joiner
 
 | | |
 |---|---|
-| **Looking for** | **Full-Stack Developer** — first priority · AI/ML Engineer |
+| **Looking for** | **Fullstack Developer / AIML Developer Roles** |
 | **Status** | Fresher · Immediate Joiner |
 | **Base** | Pune, India — open to remote & relocation |
 | **Education** | B.Tech, Computer Science (AI & ML) — Oriental Institute of Science and Technology, Bhopal |
@@ -87,7 +87,7 @@ I take a product from idea to a working, deployed system — frontend, API, auth
 
 ## Selected Work
 
-### CodeForge — AI-Powered Full-Stack Cloud IDE & App Builder
+### 1. Cook — AI-Powered Full-Stack Cloud IDE & App Builder
 
 A browser-based AI Cloud IDE. Prompt a streaming Anthropic Claude coding agent over Server-Sent Events, with Plan Mode and a multi-tool Build Mode that reads, edits, and writes files and validates the build — then preview it live and publish it to a shareable URL.
 
@@ -98,11 +98,11 @@ A browser-based AI Cloud IDE. Prompt a streaming Anthropic Claude coding agent o
 
 `Next.js · React · TypeScript · PostgreSQL · Prisma · Better Auth · Claude SDK · esbuild · Stripe · Tailwind CSS`
 
-[![CodeForge](https://github-readme-stats.vercel.app/api/pin/?username=kailash1354&repo=CodeForge&theme=tokyonight&hide_border=true)](https://github.com/kailash1354)
+[![Cook](https://github-readme-stats.vercel.app/api/pin/?username=kailash1354&repo=Cook&theme=tokyonight&hide_border=true)](https://github.com/kailash1354/Cook)
 
 ---
 
-### RideX — Real-Time Multi-Partner Vehicle Booking Platform
+### 2. RideX — Real-Time Multi-Partner Vehicle Booking Platform
 
 A three-role mobility platform: User, Driver/Partner, Admin. Not a CRUD demo — it has the hard parts of a real booking product.
 
@@ -119,13 +119,23 @@ A three-role mobility platform: User, Driver/Partner, Admin. Not a CRUD demo —
 
 ---
 
-### Cherry-Store — MERN E-Commerce Platform
+### 3. Authentication-Management-System — Production-Ready Auth Service
 
-A scalable MERN store with a full Admin Dashboard and User Storefront — JWT auth, PayPal payments, dynamic cart, product filtering, Redux Toolkit, and Cloudinary.
+Registration, login, email verification and password management. Reusable, secure backend auth for any app — built with Node.js, Express, and MongoDB.
 
-`MongoDB · Express · React · Node.js · Redux Toolkit · JWT · PayPal · Cloudinary`
+`Node.js · Express · MongoDB`
 
-[![Cherry-Store](https://github-readme-stats.vercel.app/api/pin/?username=kailash1354&repo=Cherry-Store&theme=tokyonight&hide_border=true)](https://github.com/kailash1354/Cherry-Store)
+[![Authentication-Management-System](https://github-readme-stats.vercel.app/api/pin/?username=kailash1354&repo=Authentication-Management-System&theme=tokyonight&hide_border=true)](https://github.com/kailash1354/Authentication-Management-System)
+
+---
+
+### 4. LinkedIn-Bot — Autonomous LinkedIn Job Applier
+
+Automates LinkedIn job applications in Python — built to save hours of repetitive applying.
+
+`Python`
+
+[![LinkedIn-Bot](https://github-readme-stats.vercel.app/api/pin/?username=kailash1354&repo=LinkedIn-Bot&theme=tokyonight&hide_border=true)](https://github.com/kailash1354/LinkedIn-Bot)
 
 ---
 
@@ -134,10 +144,8 @@ A scalable MERN store with a full Admin Dashboard and User Storefront — JWT au
 | Project | One line |
 |---|---|
 | [Fleek Ecom Multivendor Store](https://github.com/kailash1354/Fleek-Ecom-Multivendor-Store) | Multivendor e-commerce — multiple sellers, storefront and product management |
-| [Authentication-Management-System](https://github.com/kailash1354/Authentication-Management-System) | Production-ready auth — registration, login, email verification, password management |
 | [Project-Camp-Backend](https://github.com/kailash1354/Project-Camp-Backend) | REST API for collaborative project management — projects, tasks, subtasks, notes, RBAC |
 | [Cherry-Ai-Assistant](https://github.com/kailash1354/Cherry-Ai-Assistant) | macOS voice assistant — wake-word, web search, music, news, text-to-speech |
-| [LinkedIn-Bot](https://github.com/kailash1354/LinkedIn-Bot) | Autonomous LinkedIn job applier in Python |
 | [Cherry-Tube](https://github.com/kailash1354/Cherry-Tube-Youtube-Clone-) | Fully functional YouTube clone in React |
 
 **[Browse all 30+ repositories →](https://github.com/kailash1354?tab=repositories)**
@@ -152,8 +160,6 @@ A scalable MERN store with a full Admin Dashboard and User Storefront — JWT au
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kailash1354&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=kailash1354&theme=tokyonight&hide_border=true)
-
 </div>
 
 ---
@@ -166,7 +172,7 @@ A scalable MERN store with a full Admin Dashboard and User Storefront — JWT au
 
 If you're hiring for a full-stack or AI/ML role, I'd love to hear from you.
 
-**[LinkedIn](https://www.linkedin.com/in/kailash1354/) · [Portfolio](https://kailashaghav.vercel.app/) · [kailashaghav1354@gmail.com](mailto:kailashaghav1354@gmail.com) · +91 73540 74266**
+kailashaghav1354@gmail.com · +91 73540 74266
 
 *Pune, India — open to remote & relocation*
 
